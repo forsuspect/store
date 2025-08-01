@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore Pro - Eletrônicos & Desenvolvimento Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>TechStore Pro</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#electronics" class="nav-link">Eletrônicos</a></li>
+                    <li><a href="#webdev" class="nav-link">Desenvolvimento Web</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Tecnologia</span> que 
+                    <span class="gradient-text">Transforma</span>
+                </h1>
+                <p class="hero-subtitle">Eletrônicos de última geração e soluções web personalizadas para impulsionar seu negócio</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i>
+                        Explorar Produtos
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-code"></i>
+                        Serviços Web
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-headphones"></i>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Electronics Section -->
+    <section id="electronics" class="section">
+        <div class="container">
+            <h2 class="section-title">Eletrônicos Premium</h2>
+            <p class="section-subtitle">Descubra nossa seleção de produtos tecnológicos de alta qualidade</p>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="smartphone">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=200&width=200" alt="Smartphone">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Smartphone Pro Max</h3>
+                        <p class="product-price">R$ 2.999,00</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <button class="btn btn-cart">
+                            <i class="fas fa-cart-plus"></i>
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="laptop">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=200&width=200" alt="Laptop Gamer">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Laptop Gamer Ultra</h3>
+                        <p class="product-price">R$ 4.599,00</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <button class="btn btn-cart">
+                            <i class="fas fa-cart-plus"></i>
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="headphones">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=200&width=200" alt="Fones Bluetooth">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Fones Bluetooth Premium</h3>
+                        <p class="product-price">R$ 899,00</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <button class="btn btn-cart">
+                            <i class="fas fa-cart-plus"></i>
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="smartwatch">
+                    <div class="product-image">
+                        <img src="/placeholder.svg?height=200&width=200" alt="Smartwatch">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Smartwatch Fitness</h3>
+                        <p class="product-price">R$ 1.299,00</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <button class="btn btn-cart">
+                            <i class="fas fa-cart-plus"></i>
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Development Section -->
+    <section id="webdev" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Desenvolvimento Web</h2>
+            <p class="section-subtitle">Soluções digitais personalizadas para seu negócio</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>Sites Responsivos</h3>
+                    <p>Criamos sites modernos e responsivos que se adaptam a qualquer dispositivo</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Design Responsivo</li>
+                        <li><i class="fas fa-check"></i> SEO Otimizado</li>
+                        <li><i class="fas fa-check"></i> Performance Alta</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 2.500</div>
+                    <button class="btn btn-primary">Solicitar Orçamento</button>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">Mais Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Lojas virtuais completas com sistema de pagamento integrado</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Carrinho de Compras</li>
+                        <li><i class="fas fa-check"></i> Gateway de Pagamento</li>
+                        <li><i class="fas fa-check"></i> Painel Administrativo</li>
+                        <li><i class="fas fa-check"></i> Relatórios de Vendas</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 5.500</div>
+                    <button class="btn btn-primary">Solicitar Orçamento</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Apps Mobile</h3>
+                    <p>Aplicativos nativos e híbridos para iOS e Android</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> React Native</li>
+                        <li><i class="fas fa-check"></i> Interface Intuitiva</li>
+                        <li><i class="fas fa-check"></i> Push Notifications</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 8.000</div>
+                    <button class="btn btn-primary">Solicitar Orçamento</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre a TechStore Pro</h2>
+                    <p>Somos uma empresa especializada em tecnologia, oferecendo os melhores produtos eletrônicos e soluções web personalizadas. Com mais de 10 anos de experiência no mercado, nossa missão é democratizar o acesso à tecnologia de qualidade.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10000">0</div>
+                            <div class="stat-label">Produtos Vendidos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Sites Criados</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label">% Satisfação</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="tech-animation">
+                        <div class="orbit orbit-1">
+                            <div class="planet"><i class="fas fa-laptop"></i></div>
+                        </div>
+                        <div class="orbit orbit-2">
+                            <div class="planet"><i class="fas fa-mobile-alt"></i></div>
+                        </div>
+                        <div class="orbit orbit-3">
+                            <div class="planet"><i class="fas fa-code"></i></div>
+                        </div>
+                        <div class="center-planet">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Pronto para começar seu projeto? Fale conosco!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Av. Tecnologia, 1234<br>São Paulo, SP - 01234-567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>(11) 9999-8888</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p>contato@techstorepro.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Serviço</label>
+                        <select id="service" required>
+                            <option value="" disabled selected>Selecione um serviço</option>
+                            <option value="electronics">Produtos Eletrônicos</option>
+                            <option value="website">Site Responsivo</option>
+                            <option value="ecommerce">E-commerce</option>
+                            <option value="mobile">App Mobile</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="#home" class="logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>TechStore Pro</span>
+                    </a>
+                    <p>Tecnologia que transforma negócios e conecta pessoas.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Produtos</h4>
+                    <ul>
+                        <li><a href="#">Smartphones</a></li>
+                        <li><a href="#">Laptops</a></li>
+                        <li><a href="#">Fones de Ouvido</a></li>
+                        <li><a href="#">Smartwatches</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#">Sites Responsivos</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                        <li><a href="#">Apps Mobile</a></li>
+                        <li><a href="#">Consultoria</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Garantia</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 TechStore Pro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
